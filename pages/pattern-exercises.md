@@ -4,13 +4,42 @@ layout: quote
 
 # Pattern Exercises
 
-For each pattern below, study the target output first, then write the code to reproduce it.
 
-<v-click>
+<div class="grid grid-cols-2 gap-4 mt-4">
 
-Use `"*" * n` to print `n` stars on one line.
+```text
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+```
 
-</v-click>
+```text
+* * * * * 
+* * * * 
+* * * 
+* * 
+* 
+```
+
+```text
+* * * * * 
+* * * * * 
+* * * * * 
+* * * * * 
+* * * * * 
+```
+
+```text
+1
+1 2
+1 2 3
+1 2 3 4
+1 2 3 4 5
+```
+
+</div>
 
 
 ---
@@ -27,12 +56,7 @@ layout: quote
 * * * * * 
 ```
 
-```python
-rows = 5
 
-# Loop from 1 to rows
-# Print "*" repeated i times
-```
 
 <v-click>
 
@@ -62,12 +86,6 @@ layout: quote
 * 
 ```
 
-```python
-rows = 5
-
-# Loop from rows down to 1
-# Hint: range(rows, 0, -1)
-```
 
 <v-click>
 
@@ -95,13 +113,6 @@ layout: quote
 * * * * * 
 * * * * * 
 * * * * * 
-```
-
-```python
-size = 5
-
-# Loop `size` times
-# Each row prints `size` stars
 ```
 
 <v-click>
@@ -139,13 +150,7 @@ zoom: 0.8
 1 2 3 4 5
 ```
 
-```python
-rows = 5
 
-# Loop from 1 to rows
-# Build a string of numbers from 1 to i, separated by spaces
-# Hint: " ".join([str(n) for n in range(1, i + 1)])
-```
 
 <v-click>
 

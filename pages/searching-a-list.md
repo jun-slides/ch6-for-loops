@@ -42,12 +42,6 @@ for i in range(len(names)):
 </v-click>
 
 
----
-layout: quote
----
-
-# Your turn
-
 <v-click>
 
 [QUESTION] What happens if you search for a name that isn't in the list?
