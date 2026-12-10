@@ -4,7 +4,7 @@ layout: quote
 
 # Exercise: Send Invitations
 
-Generates a personalized party invitation for each guest in the list.
+Generates a party invitation for each guest in the list.
 
 
 ---
@@ -13,12 +13,19 @@ layout: quote
 
 # Instructions
 
-<v-clicks>
+<v-click>
 
-- Loop through a list of guests and print a personalized multi-line invitation for each one. Add a blank line between each invitation.
+Loop through a list of guests and print a multi-line invitation for each one. 
+<br>
+Add a blank line between each invitation.
 
-</v-clicks>
+```python
+guests = ["Alice", "Bob", "Charlie", "Diana", "Eve"]
+```
 
+</v-click>
+
+<v-click>
 
 Expected output
 
@@ -33,17 +40,17 @@ Dear Bob,
 You're invited to my party!
 Saturday at 7pm
 - Your friend
-```
-
-<v-click>
 
 ...and so on for each guest.
+```
 
 </v-click>
 
 
+
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Starting code
@@ -62,6 +69,7 @@ print("=== Party Invitations ===")
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Solution

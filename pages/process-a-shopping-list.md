@@ -13,11 +13,20 @@ layout: quote
 
 # Instructions
 
-<v-clicks>
+<v-click>
 
-- Loop through a shopping list and print each item with a numbered counter. At the end, show the total number of items.
+Loop through a shopping list and print each item with a numbered counter. 
+<br>
+At the end, show the total number of items.
 
-</v-clicks>
+```python
+shopping = ["milk", "bread", "eggs", "cheese", "apples"]
+```
+
+</v-click>
+
+
+<v-click>
 
 
 **Expected output**
@@ -33,9 +42,12 @@ layout: quote
 Total items: 5
 ```
 
+</v-click>
+
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Starting code
@@ -59,6 +71,7 @@ item_number = 1
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Solution

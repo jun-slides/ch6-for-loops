@@ -17,6 +17,7 @@ Displays a numbered ATM menu using a loop, then lets the user pick an option by 
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Instructions: 
@@ -47,6 +48,7 @@ Part B, handle the selection
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Expected output
@@ -66,6 +68,7 @@ You selected: Withdraw
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Starting code
@@ -86,6 +89,7 @@ print("=== ATM Menu ===")
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Solution

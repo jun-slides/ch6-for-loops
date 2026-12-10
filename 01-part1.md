@@ -26,12 +26,13 @@ src: ./pages/1-for-loops-with-lists.md
 ---
 
 ---
-src: ./pages/2-doing-more-in-each-loop.md
+src: ./pages/warm-up-exercises.md
 ---
 
 ---
-src: ./pages/warm-up-exercises.md
+src: ./pages/2-doing-more-in-each-loop.md
 ---
+
 
 ---
 src: ./pages/process-a-shopping-list.md
@@ -47,17 +48,5 @@ src: ./pages/select-an-item-from-a-menu.md
 
 ---
 src: ./pages/words-to-sentence.md
----
-
----
-src: ./pages/3-for-loops-with-numerical-lists.md
----
-
----
-src: ./pages/calculate-total-from-prices.md
----
-
----
-src: ./pages/calculating-average.md
 ---
 

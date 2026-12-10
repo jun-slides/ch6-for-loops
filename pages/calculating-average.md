@@ -9,16 +9,20 @@ Calculates the average height from a list of measurements.
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Instructions
 
-<v-clicks>
+You have a list of heights in centimeters. Use a loop to add them all up, 
+<br>
+then divide by the number of items to get the average.
 
-- You have a list of heights in centimeters. Use a loop to add them all up, then divide by the number of items to get the average.
+```python
+heights = [151, 145, 179, 168]
+```
 
-</v-clicks>
-
+<v-click>
 
 Expected output
 
@@ -26,9 +30,13 @@ Expected output
 Average height: 160.75cm
 ```
 
+</v-click>
+
+
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Starting code
@@ -48,6 +56,7 @@ heights = [151, 145, 179, 168]
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution
@@ -63,18 +72,21 @@ average = total / len(heights)
 print(f"Average height: {average}cm")  # 160.75
 ```
 
-
----
-layout: quote
----
-
-# Without len()
+<v-click>
 
 [QUESTION] Can you solve it without relying on the len function?
 
-<v-click>
 
-**Answer**
+</v-click>
+
+
+---
+layout: quote
+zoom: 1.3
+---
+
+# Without the len() function
+
 
 ```python
 heights = [151, 145, 179, 168]
@@ -88,5 +100,3 @@ for height in heights:
 average = total / count
 print(f"Average height: {average}cm")  # 160.75
 ```
-
-</v-click>

@@ -19,6 +19,13 @@ Code
 
 ````md magic-move {lines:true}
 ```python
+# store all the pizzas in a list
+
+# Loop through each pizza in the list
+# Print the pizza name
+```
+
+```python
 pizzas = ["pepperoni", "margherita", "bbq chicken", "hawaiian"]
 
 # Loop through each pizza in the list
@@ -77,7 +84,6 @@ for pizza in pizzas:
 
 ---
 layout: quote
-zoom: 0.9
 ---
 
 # Warm up exercises
@@ -139,6 +145,13 @@ Code
 
 ````md magic-move {lines:true}
 ```python
+# Store the animals in a list
+
+# Loop through each animal
+# Print the animal name
+```
+
+```python
 pets = ["dog", "cat", "rabbit", "hamster"]
 
 # Loop through each animal
@@ -193,7 +206,6 @@ for animal in pets:
 
 ---
 layout: quote
-zoom: 0.9
 ---
 
 # Warm up exercises

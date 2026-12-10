@@ -9,15 +9,22 @@ Adds up all prices in a list using a loop, then calculates total.
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Instructions
 
-<v-clicks>
 
-- You have a list of prices from a shopping trip. Write a program that loops through each price and adds it to a running total, then prints the final amount.
+You have a list of prices from a shopping trip. 
+<br>
+Write a program that loops through each price and adds it to a running total, 
+<br>
+then prints the final amount.
 
-</v-clicks>
+```python
+prices = [12.99, 8.50, 24.00, 5.75, 15.25]
+```
+
 
 <v-click>
 
@@ -31,6 +38,7 @@ Total: $66.49
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Starting code
@@ -50,6 +58,7 @@ total = 0
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution

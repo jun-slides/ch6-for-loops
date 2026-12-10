@@ -10,6 +10,20 @@ drawings:
 
 # part 2
 
+
+---
+src: ./pages/3-for-loops-with-numerical-lists.md
+---
+
+---
+src: ./pages/calculate-total-from-prices.md
+---
+
+---
+src: ./pages/calculating-average.md
+---
+
+
 ---
 src: ./pages/celsius-to-fahrenheit.md
 ---

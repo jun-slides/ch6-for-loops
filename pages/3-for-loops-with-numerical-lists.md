@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Loops with numbers
@@ -15,6 +16,7 @@ But numeric lists unlock a new class of problems: accumulating totals, finding t
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # The accumulator pattern
@@ -31,17 +33,17 @@ for score in scores:
 print(f"Total: {total}")
 ```
 
-
 ---
 layout: quote
+zoom: 1.2
 ---
 
-# How the accumulator works
+# How it works
 
 Same loop with three scores:
 
-````md magic-move {lines:true}
-```python {*|4}
+````md magic-move {lines:true,duration:500}
+```python {*|1|2}
 scores = [85, 92, 78]
 total = 0
 
@@ -51,114 +53,254 @@ for score in scores:
 print(f"Total: {total}")
 ```
 
-```python {4|5}
+```python {2|3-4}
 scores = [85, 92, 78]
-total = 0
+total = 0     # total: 0
 
-for score in scores:   # score = 85
+for score in scores:
     total += score
 
 print(f"Total: {total}")
 ```
 
-```python {5}
+```python {3-4|5}
 scores = [85, 92, 78]
-total = 0
+total = 0     # total: 0
+#             ⬇️
+for score in [85, 92, 78]:     # (score = 85)
+    total += score
 
-for score in scores:   # score = 85
+print(f"Total: {total}")
+```
+
+```python {5|2,5}
+scores = [85, 92, 78]
+total = 0     # total: 0
+#             ⬇️
+for score in [85, 92, 78]:     # (score = 85)
+    total = total + score
+
+print(f"Total: {total}")
+```
+
+```python {2,5|3-5}
+scores = [85, 92, 78]
+total = 0     # total: 0
+#             ⬇️
+for score in [85, 92, 78]:     # (score = 85)
+    total = 0 + score
+
+print(f"Total: {total}")
+```
+
+```python {3-5|5}
+scores = [85, 92, 78]
+total = 0     # total: 0
+#             ⬇️
+for score in [85, 92, 78]:     # (score = 85)
     total = 0 + 85
 
 print(f"Total: {total}")
 ```
 
-```python {5|4}
+```python {5|2,5}
 scores = [85, 92, 78]
-total = 0
-
-for score in scores:   # score = 85
+total = 0     # total: 0
+#             ⬇️
+for score in [85, 92, 78]:     # (score = 85)
     total = 85
 
 print(f"Total: {total}")
 ```
 
-```python {4|5}
+```python {2,5}
 scores = [85, 92, 78]
-total = 0
-
-for score in scores:   # score = 92
+total = 0     # total: 85
+#             ⬇️
+for score in [85, 92, 78]:     # (score = 85)
     total = 85
 
 print(f"Total: {total}")
 ```
 
-```python {5}
+```python {2,5|3-4}
 scores = [85, 92, 78]
-total = 0
+total = 0     # total: 85
+#             ⬇️
+for score in [85, 92, 78]:     # (score = 85)
+    total += score
 
-for score in scores:   # score = 92
+print(f"Total: {total}")
+```
+
+```python {3-4|5}
+scores = [85, 92, 78]
+total = 0     # total: 85
+#                 ⬇️
+for score in [85, 92, 78]:     # (score = 92)
+    total += score
+
+print(f"Total: {total}")
+```
+
+```python {5|2,5}
+scores = [85, 92, 78]
+total = 0     # total: 85
+#                 ⬇️
+for score in [85, 92, 78]:     # (score = 92)
+    total = total + score
+
+print(f"Total: {total}")
+```
+
+```python {2,5|3-5}
+scores = [85, 92, 78]
+total = 0     # total: 85
+#                 ⬇️
+for score in [85, 92, 78]:     # (score = 92)
+    total = 85 + score
+
+print(f"Total: {total}")
+```
+
+```python {3-5|5}
+scores = [85, 92, 78]
+total = 0     # total: 85
+#                 ⬇️
+for score in [85, 92, 78]:     # (score = 92)
     total = 85 + 92
 
 print(f"Total: {total}")
 ```
 
-```python {5|4}
+```python {5|2,5}
 scores = [85, 92, 78]
-total = 0
-
-for score in scores:   # score = 92
+total = 0     # total: 85
+#                 ⬇️
+for score in [85, 92, 78]:     # (score = 92)
     total = 177
 
 print(f"Total: {total}")
 ```
 
-```python {4|5}
+```python {2,5}
 scores = [85, 92, 78]
-total = 0
-
-for score in scores:   # score = 78
+total = 0     # total: 177
+#                 ⬇️
+for score in [85, 92, 78]:     # (score = 92)
     total = 177
 
 print(f"Total: {total}")
 ```
 
-```python {5}
+```python {2,5|3-4}
 scores = [85, 92, 78]
-total = 0
+total = 0     # total: 177
+#                 ⬇️
+for score in [85, 92, 78]:     # (score = 92)
+    total += score
 
-for score in scores:   # score = 78
+print(f"Total: {total}")
+```
+
+```python {3-4|5}
+scores = [85, 92, 78]
+total = 0     # total: 177
+#                     ⬇️
+for score in [85, 92, 78]:     # (score = 78)
+    total += score
+
+print(f"Total: {total}")
+```
+
+```python {5|2,5}
+scores = [85, 92, 78]
+total = 0     # total: 177
+#                     ⬇️
+for score in [85, 92, 78]:     # (score = 78)
+    total = total + score
+
+print(f"Total: {total}")
+```
+
+```python {2,5|3-5}
+scores = [85, 92, 78]
+total = 0     # total: 177
+#                     ⬇️
+for score in [85, 92, 78]:     # (score = 78)
+    total = 177 + score
+
+print(f"Total: {total}")
+```
+
+```python {3-5|5}
+scores = [85, 92, 78]
+total = 0     # total: 177
+#                     ⬇️
+for score in [85, 92, 78]:     # (score = 78)
     total = 177 + 78
 
 print(f"Total: {total}")
 ```
 
-```python {5|7}
+```python {5|2,5}
 scores = [85, 92, 78]
-total = 0
-
-for score in scores:   # score = 78
+total = 0     # total: 177
+#                     ⬇️
+for score in [85, 92, 78]:     # (score = 78)
     total = 255
+
+print(f"Total: {total}")
+```
+
+```python {2,5}
+scores = [85, 92, 78]
+total = 0     # total: 255
+#                     ⬇️
+for score in [85, 92, 78]:     # (score = 78)
+    total = 255
+
+print(f"Total: {total}")
+```
+
+```python {2,5|3-4}
+scores = [85, 92, 78]
+total = 0     # total: 255
+#                     ⬇️
+for score in [85, 92, 78]:     # (score = 78)
+    total += score
+
+print(f"Total: {total}")
+```
+
+```python {3-4|7|2,7}
+scores = [85, 92, 78]
+total = 0     # total: 255
+
+for score in [85, 92, 78]:     # no scores left, loop ends
+    total += score
 
 print(f"Total: {total}")
 ```
 
 ```python {7}
 scores = [85, 92, 78]
-total = 0
+total = 0     # total: 255
 
-for score in scores:   # score = 78
-    total = 255
+for score in [85, 92, 78]:     # no scores left, loop ends
+    total += score
 
-print(f"Total: 255")
+print("Total: 255")
 ```
 
 ```python {7}
 scores = [85, 92, 78]
-total = 0
+total = 0     # total: 255
 
-for score in scores:   # score = 78
-    total = 255
+for score in [85, 92, 78]:     # no scores left, loop ends
+    total += score
 
-print(f"Total: 255")   # Total: 255
+print("Total: 255")   # Total: 255
 ```
 
 ```python {*}
@@ -170,5 +312,4 @@ for score in scores:
 
 print(f"Total: {total}")
 ```
-
 ````

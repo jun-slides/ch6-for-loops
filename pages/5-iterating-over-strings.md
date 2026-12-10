@@ -13,15 +13,10 @@ for letter in name:
     print(letter)
 ```
 
-<v-click>
-
-[PREDICT] What will this print?
-
-</v-click>
 
 <v-click>
 
-Each letter on its own line:
+Output:
 
 ```text
 P
