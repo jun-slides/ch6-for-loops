@@ -13,25 +13,27 @@ layout: quote
 
 # Part A: Find the Maximum
 
-<v-clicks>
+Loop through a list of temperatures and find the highest one. 
 
-- Loop through a list of temperatures and find the highest one. Start by assuming the first temperature is the highest, then update it whenever you find something bigger.
+**Given Temperatures list**
+```python
+temperatures = [72, 68, 75, 80, 65, 77, 82]
+```
 
+<br>
 
+<v-click>
 
 Expected output
-
-
 ```text
-Temperatures: [72, 68, 75, 80, 65, 77, 82]
 Highest: 82°F
 ```
 
-</v-clicks>
-
+</v-click>
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Starting code
@@ -39,8 +41,8 @@ layout: quote
 ```python
 temperatures = [72, 68, 75, 80, 65, 77, 82]
 
-# Initialize highest to the first element
-highest = temperatures[0]
+# Initialize a variable to store the highest value
+
 
 # Loop through each temp
 # If temp > highest, update highest
@@ -51,6 +53,7 @@ highest = temperatures[0]
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Solution
@@ -103,9 +106,23 @@ print(f"Highest: {highest}°F")
 ```
 ````
 
+<v-click>
+
+[QUESTION] Why do we start with `highest = temperatures[0]` instead of `highest = 0`?
+
+</v-click>
+
+<v-click>
+
+[TRY IT] Change the temperatures and verify it still works.
+
+</v-click>
+
+
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # How the highest value is found
@@ -270,18 +287,6 @@ print(f"Highest: {highest}°F")
 ````
 
 
-<v-click>
-
-[QUESTION] Why do we start with `highest = temperatures[0]` instead of `highest = 0`?
-
-</v-click>
-
-<v-click>
-
-[TRY IT] Change the temperatures and verify it still works.
-
-</v-click>
-
 
 ---
 layout: quote
@@ -289,23 +294,30 @@ layout: quote
 
 # Part B: Find the Minimum
 
-<v-clicks>
 
-- Same idea — now find the lowest temperature. Start with the first element and update whenever you find something smaller.
+Same idea — now find the lowest temperature.
+
+**Given temperatures list**
+```python
+temperatures = [72, 68, 75, 80, 65, 77, 82]
+
+```
 
 
-Expected output
+<v-click>
+
+**Expected output**
 
 ```text
-Temperatures: [72, 68, 75, 80, 65, 77, 82]
 Lowest: 65°F
 ```
 
-</v-clicks>
+</v-click>
 
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Starting code
@@ -325,6 +337,7 @@ lowest = temperatures[0]
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution
@@ -392,28 +405,34 @@ layout: quote
 
 Now let's combine both — tracking highest and lowest in a single pass. Notice you only need to loop once to find both.
 
-<v-clicks>
-
-- Track both the highest and lowest temperature in one loop. Use two separate `if` statements.
-
-</v-clicks>
+<v-click>
+Track both the highest and lowest temperature in one loop. Use two separate `if` statements.
+</v-click>
 
 
----
-layout: quote
----
+<v-click>
 
-# Expected output
+**Given temperatures list**
+```python
+temperatures = [72, 68, 75, 80, 65, 77, 82]
+```
 
+</v-click>
+
+
+<v-click>
+
+**Expected output**
 ```text
-This week's temperatures: [72, 68, 75, 80, 65, 77, 82]
 Highest: 82°F
 Lowest: 65°F
 ```
 
+</v-click>
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Starting code
@@ -435,6 +454,7 @@ lowest = temperatures[0]
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution

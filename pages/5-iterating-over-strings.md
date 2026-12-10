@@ -1,10 +1,11 @@
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Iterating over strings
 
-Remember from the lists chapter — strings and lists are both **sequences**. That means you can loop through a string just like a list, one character at a time.
+strings and lists are both **sequences**. That means you can loop through a string just like a list, one character at a time.
 
 ```python
 name = "Python"
@@ -32,11 +33,12 @@ n
 
 ---
 layout: quote
+zoom: 1.4
 ---
 
 # How the string loop runs
 
-````md magic-move {lines:true}
+````md magic-move {lines:true, duration:400}
 ```python {*|3}
 name = "Python"
 
@@ -44,53 +46,186 @@ for letter in name:
     print(letter)
 ```
 
-```python {3|4}
+```python {3}
 name = "Python"
 
 for letter in "Python":
     print(letter)
 ```
 
-```python {4}
+```python {2-3|4}
 name = "Python"
+#              ↓
+for letter in "Python":     # (letter = 'P')
+    print(letter)
+```
 
-for letter in "Python":
+```python {2,4}
+name = "Python"
+#              ↓
+for letter in "Python":     # (letter = 'P')
+    print("P")
+```
+
+```python {2,4}
+name = "Python"
+#              ↓
+for letter in "Python":     # (letter = 'P')
     print("P")   # P
 ```
 
-```python {4}
+```python {2,4|2-3}
 name = "Python"
+#              ↓
+for letter in "Python":     # (letter = 'P')
+    print(letter)
+```
 
-for letter in "Python":
+```python {2-3|4}
+name = "Python"
+#               ↓
+for letter in "Python":     # (letter = 'y')
+    print(letter)
+```
+
+```python {2,4}
+name = "Python"
+#               ↓
+for letter in "Python":     # (letter = 'y')
+    print("y")
+```
+
+```python {2,4}
+name = "Python"
+#               ↓
+for letter in "Python":     # (letter = 'y')
     print("y")   # y
 ```
 
-```python {4}
+```python {2,4|2-3}
 name = "Python"
+#               ↓
+for letter in "Python":     # (letter = 'y')
+    print(letter)
+```
 
-for letter in "Python":
+```python {2-3|4}
+name = "Python"
+#                ↓
+for letter in "Python":     # (letter = 't')
+    print(letter)
+```
+
+```python {2,4}
+name = "Python"
+#                ↓
+for letter in "Python":     # (letter = 't')
+    print("t")
+```
+
+```python {2,4}
+name = "Python"
+#                ↓
+for letter in "Python":     # (letter = 't')
     print("t")   # t
 ```
 
-```python {4}
+```python {2,4|2-3}
 name = "Python"
+#                ↓
+for letter in "Python":     # (letter = 't')
+    print(letter)
+```
 
-for letter in "Python":
+```python {2-3|4}
+name = "Python"
+#                 ↓
+for letter in "Python":     # (letter = 'h')
+    print(letter)
+```
+
+```python {2,4}
+name = "Python"
+#                 ↓
+for letter in "Python":     # (letter = 'h')
+    print("h")
+```
+
+```python {2,4}
+name = "Python"
+#                 ↓
+for letter in "Python":     # (letter = 'h')
     print("h")   # h
 ```
 
-```python {4}
+```python {2,4|2-3}
 name = "Python"
+#                 ↓
+for letter in "Python":     # (letter = 'h')
+    print(letter)
+```
 
-for letter in "Python":
+```python {2-3|4}
+name = "Python"
+#                  ↓
+for letter in "Python":     # (letter = 'o')
+    print(letter)
+```
+
+```python {2,4}
+name = "Python"
+#                  ↓
+for letter in "Python":     # (letter = 'o')
+    print("o")
+```
+
+```python {2,4}
+name = "Python"
+#                  ↓
+for letter in "Python":     # (letter = 'o')
     print("o")   # o
 ```
 
-```python {4}
+```python {2,4|2-3}
+name = "Python"
+#                  ↓
+for letter in "Python":     # (letter = 'o')
+    print(letter)
+```
+
+```python {2-3|4}
+name = "Python"
+#                   ↓
+for letter in "Python":     # (letter = 'n')
+    print(letter)
+```
+
+```python {2,4}
+name = "Python"
+#                   ↓
+for letter in "Python":     # (letter = 'n')
+    print("n")
+```
+
+```python {2,4}
+name = "Python"
+#                   ↓
+for letter in "Python":     # (letter = 'n')
+    print("n")   # n
+```
+
+```python {2,4|2-3}
+name = "Python"
+#                   ↓
+for letter in "Python":     # (letter = 'n')
+    print(letter)
+```
+
+```python {2-3}
 name = "Python"
 
-for letter in "Python":
-    print("n")   # n
+for letter in "Python":     # no letters left, loop ends
+    print(letter)
 ```
 
 ```python {*}
@@ -99,12 +234,11 @@ name = "Python"
 for letter in name:
     print(letter)
 ```
-
 ````
-
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Counting characters

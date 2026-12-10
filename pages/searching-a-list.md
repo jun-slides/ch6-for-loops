@@ -4,12 +4,19 @@ layout: quote
 
 # Exercise: Searching a list
 
-Uses a loop and `range()` to search through a list — finding a name's position, or the name at a given position.
+Uses a loop and `range()` to search through a list.
 
+<div v-click>
+  <iframe
+    v-if="$clicks >= 1"
+    src="https://trinket.strivemath.org/embed/python3/a97c89e3bf74?outputOnly=true&runOption=run&start=result"
+    class="w-full h-80 rounded-lg border border-gray-500/40 mt-6"
+  ></iframe>
+</div>
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.1
 ---
 
 # Exercise 1: Name Finder
@@ -20,9 +27,9 @@ Ask the user to type a name and find its index in the list.
 names = ['Alice', 'Bob', 'Charlie', 'Diana', 'Eric', 'Fred']
 search = input("Enter a name: ")
 
-# Loop through using range(len(names))
-# If the name at index i matches search, print the index
 ```
+
+<br>
 
 <v-click>
 
@@ -57,18 +64,33 @@ layout: quote
 
 Ask the user to enter an index and print the name stored at that position.
 
-```python
-names = ['Alice', 'Bob', 'Charlie', 'Diana', 'Eric', 'Fred']
-search = int(input("Enter an index: "))
-```
+<div v-click>
+  <iframe
+    v-if="$clicks >= 1"
+    src="https://trinket.strivemath.org/embed/python3/a97c89e3bf74?outputOnly=true&runOption=run&start=result"
+    class="w-full h-80 rounded-lg border border-gray-500/40 mt-6"
+  ></iframe>
+</div>
 
 
 ---
 layout: quote
 ---
 
-# Solution
+# Exercise 2: Index Lookup
 
+**Starting code**
+
+```python
+names = ['Alice', 'Bob', 'Charlie', 'Diana', 'Eric', 'Fred']
+search = int(input("Enter an index: "))
+```
+
+<v-click>
+
+**Solution**
+
+````md magic-move {lines:true}
 ```python
 names = ['Alice', 'Bob', 'Charlie', 'Diana', 'Eric', 'Fred']
 search = int(input("Enter an index: "))
@@ -80,11 +102,6 @@ for i in range(len(names)):
 ```
 
 
----
-layout: quote
----
-
-# Solution 2
 
 ```python
 names = ['Alice', 'Bob', 'Charlie', 'Diana', 'Eric', 'Fred']
@@ -94,3 +111,16 @@ search = int(input("Enter an index: "))
 name = names[search]
 print(f"At index {search}: {name}")
 ```
+
+```python
+names = ['Alice', 'Bob', 'Charlie', 'Diana', 'Eric', 'Fred']
+search = int(input("Enter an index: "))
+
+# You don't actually need a for loop to solve this exercise.
+if search >= 0 and search < len(names):   # avoiding index erra
+    name = names[search]
+    print(f"At index {search}: {name}")
+```
+````
+
+</v-click>

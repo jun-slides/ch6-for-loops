@@ -6,14 +6,22 @@ layout: quote
 
 Calculates the total of even numbers generated using the range function
 
+<div v-click>
+  <iframe
+    v-if="$clicks >= 1"
+    src="https://trinket.strivemath.org/embed/python3/cb0056603a33?outputOnly=true&runOption=run&start=result"
+    class="w-full h-80 rounded-lg border border-gray-500/40 mt-6"
+  ></iframe>
+</div>
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Instructions
 
-You are going to write a program that calculates the sum of all the even numbers from 1 to X. If X is 100 then the first even number would be 2 and the last one is 100:
+Write a program that calculates the sum of all the even numbers from 1 to X. If X is 100 then the first even number would be 2 and the last one is 100:
 
 <v-click>
 
@@ -47,6 +55,7 @@ Output: 702
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Starting code
@@ -60,11 +69,12 @@ target = int(input("Enter a number: "))
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Solution 1
 
-```python
+```python {lines:true}
 target = int(input("Enter a number: "))
 
 even_sum = 0
@@ -78,14 +88,16 @@ print(even_sum)
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Solution 2
 
-```python
+```python {lines:true}
 target = int(input("Enter a number: "))
 
 even_sum = 0
+
 for number in range(1, target + 1):
     if number % 2 == 0:
         even_sum += number
@@ -96,6 +108,7 @@ print(even_sum)
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # How Solution 1 works

@@ -21,11 +21,10 @@ layout: quote
 
 # Instructions
 
-<v-clicks>
+Ask the user which number's multiplication table they want to see. 
+<br>
+Then loop from 1 to 10 and print each equation.
 
-- Ask the user which number's multiplication table they want to see. Then loop from 1 to 10 and print each equation.
-
-</v-clicks>
 
 <v-click>
 
@@ -54,6 +53,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Starting code
@@ -71,6 +71,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution

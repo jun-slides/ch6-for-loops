@@ -1,5 +1,6 @@
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Built-in math functions: min(), max(), sum()
@@ -9,9 +10,9 @@ Once you have a list of numbers, Python gives you three built-in functions that 
 ```python {*|3|4|5|*}
 scores = [85, 92, 78, 90, 88]
 
-print(min(scores))    # 78
-print(max(scores))    # 92
-print(sum(scores))    # 433
+min(scores)    # 78
+max(scores)    # 92
+sum(scores)    # 433
 ```
 
 <v-click>
@@ -23,6 +24,7 @@ You've already written loops that manually track the lowest, highest, and total 
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Combining them

@@ -7,6 +7,10 @@ layout: quote
 
 <div class="grid grid-cols-2 gap-4 mt-4">
 
+<div>
+
+**Pattern 1: Growing Triangle**
+
 ```text
 * 
 * * 
@@ -14,6 +18,12 @@ layout: quote
 * * * * 
 * * * * * 
 ```
+
+</div>
+
+<div>
+
+**Pattern 2: Shrinking Triangle**
 
 ```text
 * * * * * 
@@ -23,6 +33,12 @@ layout: quote
 * 
 ```
 
+</div>
+
+<div>
+
+**Pattern 3: Square of Stars**
+
 ```text
 * * * * * 
 * * * * * 
@@ -30,6 +46,12 @@ layout: quote
 * * * * * 
 * * * * * 
 ```
+
+</div>
+
+<div>
+
+**Pattern 4: Number Staircase**
 
 ```text
 1
@@ -41,6 +63,7 @@ layout: quote
 
 </div>
 
+</div>
 
 ---
 layout: quote
@@ -48,28 +71,29 @@ layout: quote
 
 # Pattern 1: Growing Triangle
 
-```text
-* 
-* * 
-* * * 
-* * * * 
-* * * * * 
-```
+<div v-click>
+  <iframe
+    v-if="$clicks >= 1"
+    src="https://trinket.strivemath.org/embed/python3/0a8009a6f258?outputOnly=true&runOption=run&start=result"
+    class="w-full h-80 rounded-lg border border-gray-500/40 mt-6"
+  ></iframe>
+</div>
 
 
+---
+layout: quote
+---
 
-<v-click>
 
-**Solution**
+# Solution
 
 ```python
 rows = 5
 
 for i in range(1, rows + 1):
-    print("*" * i)
+    print("* " * i)
 ```
 
-</v-click>
 
 
 ---
@@ -95,7 +119,7 @@ layout: quote
 rows = 5
 
 for i in range(rows, 0, -1):
-    print("*" * i)
+    print("* " * i)
 ```
 
 </v-click>
@@ -137,7 +161,6 @@ for i in range(size):
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # Pattern 4: Number Staircase
@@ -156,6 +179,18 @@ zoom: 0.8
 
 **Solution**
 
+````md magic-move {lines:true}
+```python
+rows = 5
+
+for i in range(1, rows + 1):
+    for j in range(1, i + 1):
+        print(j, end=' ')
+
+    print()
+
+```
+
 ```python
 rows = 5
 
@@ -169,5 +204,6 @@ for i in range(1, rows + 1):
 for i in range(1, rows + 1):
     print(" ".join([str(n) for n in range(1, i + 1)]))
 ```
+````
 
 </v-click>

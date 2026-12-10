@@ -15,7 +15,15 @@ layout: quote
 
 You have a list of test scores. Loop through each one and convert it to a letter grade using these rules:
 
-<v-clicks>
+```python
+scores = [85, 92, 78, 95, 67, 88]
+```
+
+<br>
+
+<v-click>
+
+Grading Criteria
 
 - 90+ ⇒ A
 - 80+ ⇒ B
@@ -23,14 +31,23 @@ You have a list of test scores. Loop through each one and convert it to a letter
 - 60+ = D
 - below 60 = F
 
-</v-clicks>
+</v-click>
 
 
 ---
 layout: quote
 ---
 
-# Expected output
+# Instructions
+
+**Given Scores List**
+```python
+scores = [85, 92, 78, 95, 67, 88]
+```
+
+<br>
+
+**Expected output**
 
 ```text
 === Class Grades ===
@@ -45,6 +62,7 @@ Score: 88 → Grade: B
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Starting code
@@ -57,7 +75,6 @@ print("=== Class Grades ===")
 # Step 2: Loop through each score
 
 # Use if/elif/else to determine letter grade
-# grading conditionals already provided to keep focus on the loop
 score = 85
 if score >= 90:
     grade = "A"

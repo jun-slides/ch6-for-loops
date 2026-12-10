@@ -9,6 +9,7 @@ Write a program that prints the solution to the FizzBuzz exercise.
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Instructions
@@ -27,6 +28,7 @@ These are the rules of the FizzBuzz exercise:
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # It might start off like this
@@ -52,6 +54,7 @@ FizzBuzz
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Starting code
@@ -67,6 +70,7 @@ layout: quote
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution
@@ -87,6 +91,7 @@ for number in range(1, target + 1):
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # How the FizzBuzz check works

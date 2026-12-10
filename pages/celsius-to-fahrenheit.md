@@ -25,9 +25,21 @@ Write a loop that:
 
 </v-clicks>
 
+<v-click>
+
+Expected output
+
+```text
+0°C = 32.0°F
+20°C = 68.0°F
+37°C = 98.6°F
+100°C = 212.0°F
+```
+</v-click>
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Starting code
@@ -43,6 +55,7 @@ celsius_temps = [0, 20, 37, 100]
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # Solution

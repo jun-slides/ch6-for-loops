@@ -17,7 +17,7 @@ Loops through each character of a password to check if it has uppercase, lowerca
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.1
 ---
 
 # Instructions
@@ -59,10 +59,10 @@ length_passed = False
 
 ---
 layout: quote
-zoom: 0.62
+zoom: 0.5
 ---
 
-# Solution 1
+# Solution 
 
 ````md magic-move {lines:true}
 ```python {*}
@@ -88,12 +88,6 @@ has_lower = False
 has_digit = False
 length_passed = False
 
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
 ```
 
 ```python {16}
@@ -105,12 +99,6 @@ has_lower = False
 has_digit = False
 length_passed = False
 
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
 
 password = input("Enter a password: ")
 ```
@@ -124,12 +112,7 @@ has_lower = False
 has_digit = False
 length_passed = False
 
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
+
 
 password = input("Enter a password: ")
 
@@ -151,12 +134,7 @@ has_lower = False
 has_digit = False
 length_passed = False
 
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
+
 
 password = input("Enter a password: ")
 
@@ -181,12 +159,6 @@ has_lower = False
 has_digit = False
 length_passed = False
 
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
 
 password = input("Enter a password: ")
 
@@ -216,12 +188,6 @@ has_lower = False
 has_digit = False
 length_passed = False
 
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
 
 password = input("Enter a password: ")
 
@@ -254,12 +220,6 @@ has_lower = False
 has_digit = False
 length_passed = False
 
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
 
 password = input("Enter a password: ")
 
@@ -297,12 +257,6 @@ has_lower = False
 has_digit = False
 length_passed = False
 
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
 
 password = input("Enter a password: ")
 
@@ -345,12 +299,6 @@ has_lower = False
 has_digit = False
 length_passed = False
 
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
 
 password = input("Enter a password: ")
 
@@ -398,12 +346,6 @@ has_lower = False
 has_digit = False
 length_passed = False
 
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
 
 password = input("Enter a password: ")
 
@@ -456,12 +398,6 @@ has_lower = False
 has_digit = False
 length_passed = False
 
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
 
 password = input("Enter a password: ")
 
@@ -506,618 +442,12 @@ else:
 ```
 ````
 
-
----
-layout: quote
-zoom: 0.62
----
-
-# Solution 2
-
-````md magic-move {lines:true}
-```python {*}
-min_length = 8
-has_lower = False
-has_upper = False
-has_digit = False
-length_check = False
-```
-
-```python {7-13}
-min_length = 8
-has_lower = False
-has_upper = False
-has_digit = False
-length_check = False
-
-print("=====Password Strength Checker=====")
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
-```
-
-```python {15}
-min_length = 8
-has_lower = False
-has_upper = False
-has_digit = False
-length_check = False
-
-print("=====Password Strength Checker=====")
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
-
-password = input("Enter a password: ")
-```
-
-```python {17-21}
-min_length = 8
-has_lower = False
-has_upper = False
-has_digit = False
-length_check = False
-
-print("=====Password Strength Checker=====")
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
-
-password = input("Enter a password: ")
-
-# checking for a lowercase letter
-for char in 'abcdefghijkmnopqrstuvwxyz':
-    if char in password:
-        has_lower = True
-        break
-```
-
-```python {23-27}
-min_length = 8
-has_lower = False
-has_upper = False
-has_digit = False
-length_check = False
-
-print("=====Password Strength Checker=====")
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
-
-password = input("Enter a password: ")
-
-# checking for a lowercase letter
-for char in 'abcdefghijkmnopqrstuvwxyz':
-    if char in password:
-        has_lower = True
-        break
-
-# checking for a lowercase letter
-for char in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
-    if char in password:
-        has_upper = True
-        break
-```
-
-```python {29-33}
-min_length = 8
-has_lower = False
-has_upper = False
-has_digit = False
-length_check = False
-
-print("=====Password Strength Checker=====")
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
-
-password = input("Enter a password: ")
-
-# checking for a lowercase letter
-for char in 'abcdefghijkmnopqrstuvwxyz':
-    if char in password:
-        has_lower = True
-        break
-
-# checking for a lowercase letter
-for char in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
-    if char in password:
-        has_upper = True
-        break
-
-# checking for a digit
-for char in '0123456789':
-    if char in password:
-        has_digit = True
-        break
-```
-
-```python {35-36}
-min_length = 8
-has_lower = False
-has_upper = False
-has_digit = False
-length_check = False
-
-print("=====Password Strength Checker=====")
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
-
-password = input("Enter a password: ")
-
-# checking for a lowercase letter
-for char in 'abcdefghijkmnopqrstuvwxyz':
-    if char in password:
-        has_lower = True
-        break
-
-# checking for a lowercase letter
-for char in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
-    if char in password:
-        has_upper = True
-        break
-
-# checking for a digit
-for char in '0123456789':
-    if char in password:
-        has_digit = True
-        break
-
-# checking for min length requirement
-length_check = len(password) >= min_length
-```
-
-```python {38-42}
-min_length = 8
-has_lower = False
-has_upper = False
-has_digit = False
-length_check = False
-
-print("=====Password Strength Checker=====")
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
-
-password = input("Enter a password: ")
-
-# checking for a lowercase letter
-for char in 'abcdefghijkmnopqrstuvwxyz':
-    if char in password:
-        has_lower = True
-        break
-
-# checking for a lowercase letter
-for char in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
-    if char in password:
-        has_upper = True
-        break
-
-# checking for a digit
-for char in '0123456789':
-    if char in password:
-        has_digit = True
-        break
-
-# checking for min length requirement
-length_check = len(password) >= min_length
-
-# finally giving the feedback
-if length_check and has_upper and has_lower and has_digit:
-    print("All requirements passed.")
-else:
-    print("Password not suitable")
-```
-
-```python {44-45}
-min_length = 8
-has_lower = False
-has_upper = False
-has_digit = False
-length_check = False
-
-print("=====Password Strength Checker=====")
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
-
-password = input("Enter a password: ")
-
-# checking for a lowercase letter
-for char in 'abcdefghijkmnopqrstuvwxyz':
-    if char in password:
-        has_lower = True
-        break
-
-# checking for a lowercase letter
-for char in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
-    if char in password:
-        has_upper = True
-        break
-
-# checking for a digit
-for char in '0123456789':
-    if char in password:
-        has_digit = True
-        break
-
-# checking for min length requirement
-length_check = len(password) >= min_length
-
-# finally giving the feedback
-if length_check and has_upper and has_lower and has_digit:
-    print("All requirements passed.")
-else:
-    print("Password not suitable")
-
-print()
-print('Requirements checklist')
-```
-
-```python {47-53}
-min_length = 8
-has_lower = False
-has_upper = False
-has_digit = False
-length_check = False
-
-print("=====Password Strength Checker=====")
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
-
-password = input("Enter a password: ")
-
-# checking for a lowercase letter
-for char in 'abcdefghijkmnopqrstuvwxyz':
-    if char in password:
-        has_lower = True
-        break
-
-# checking for a lowercase letter
-for char in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
-    if char in password:
-        has_upper = True
-        break
-
-# checking for a digit
-for char in '0123456789':
-    if char in password:
-        has_digit = True
-        break
-
-# checking for min length requirement
-length_check = len(password) >= min_length
-
-# finally giving the feedback
-if length_check and has_upper and has_lower and has_digit:
-    print("All requirements passed.")
-else:
-    print("Password not suitable")
-
-print()
-print('Requirements checklist')
-
-# a list of lists. each item stores the message and the boolean that determines if the requirement was passed or not
-reqs = [
-    [f'Minimum length: {min_length}', length_check],
-    ['At least one upper case letter', has_upper],
-    ['At least one lower case letter', has_lower],
-    ['At least one digit', has_digit],
-]
-```
-
-```python {55-56}
-min_length = 8
-has_lower = False
-has_upper = False
-has_digit = False
-length_check = False
-
-print("=====Password Strength Checker=====")
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
-
-password = input("Enter a password: ")
-
-# checking for a lowercase letter
-for char in 'abcdefghijkmnopqrstuvwxyz':
-    if char in password:
-        has_lower = True
-        break
-
-# checking for a lowercase letter
-for char in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
-    if char in password:
-        has_upper = True
-        break
-
-# checking for a digit
-for char in '0123456789':
-    if char in password:
-        has_digit = True
-        break
-
-# checking for min length requirement
-length_check = len(password) >= min_length
-
-# finally giving the feedback
-if length_check and has_upper and has_lower and has_digit:
-    print("All requirements passed.")
-else:
-    print("Password not suitable")
-
-print()
-print('Requirements checklist')
-
-# a list of lists. each item stores the message and the boolean that determines if the requirement was passed or not
-reqs = [
-    [f'Minimum length: {min_length}', length_check],
-    ['At least one upper case letter', has_upper],
-    ['At least one lower case letter', has_lower],
-    ['At least one digit', has_digit],
-]
-
-# sorting the requirements list to display the passed requirements at the top.
-reqs.sort(key=lambda x: x[1], reverse=True)
-```
-
-```python {58-66}
-min_length = 8
-has_lower = False
-has_upper = False
-has_digit = False
-length_check = False
-
-print("=====Password Strength Checker=====")
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
-
-password = input("Enter a password: ")
-
-# checking for a lowercase letter
-for char in 'abcdefghijkmnopqrstuvwxyz':
-    if char in password:
-        has_lower = True
-        break
-
-# checking for a lowercase letter
-for char in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
-    if char in password:
-        has_upper = True
-        break
-
-# checking for a digit
-for char in '0123456789':
-    if char in password:
-        has_digit = True
-        break
-
-# checking for min length requirement
-length_check = len(password) >= min_length
-
-# finally giving the feedback
-if length_check and has_upper and has_lower and has_digit:
-    print("All requirements passed.")
-else:
-    print("Password not suitable")
-
-print()
-print('Requirements checklist')
-
-# a list of lists. each item stores the message and the boolean that determines if the requirement was passed or not
-reqs = [
-    [f'Minimum length: {min_length}', length_check],
-    ['At least one upper case letter', has_upper],
-    ['At least one lower case letter', has_lower],
-    ['At least one digit', has_digit],
-]
-
-# sorting the requirements list to display the passed requirements at the top.
-reqs.sort(key=lambda x: x[1], reverse=True)
-
-# finally displaying the feedback using for loops this time.
-req_num = 1
-for req in reqs:
-    msg = req[0]
-    result = req[1]
-    if result:
-        print(f"{req_num}. ✅ {msg}")
-    else:
-        print(f"{req_num}. ❌ {msg}")
-```
-
-```python {68}
-min_length = 8
-has_lower = False
-has_upper = False
-has_digit = False
-length_check = False
-
-print("=====Password Strength Checker=====")
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
-
-password = input("Enter a password: ")
-
-# checking for a lowercase letter
-for char in 'abcdefghijkmnopqrstuvwxyz':
-    if char in password:
-        has_lower = True
-        break
-
-# checking for a lowercase letter
-for char in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
-    if char in password:
-        has_upper = True
-        break
-
-# checking for a digit
-for char in '0123456789':
-    if char in password:
-        has_digit = True
-        break
-
-# checking for min length requirement
-length_check = len(password) >= min_length
-
-# finally giving the feedback
-if length_check and has_upper and has_lower and has_digit:
-    print("All requirements passed.")
-else:
-    print("Password not suitable")
-
-print()
-print('Requirements checklist')
-
-# a list of lists. each item stores the message and the boolean that determines if the requirement was passed or not
-reqs = [
-    [f'Minimum length: {min_length}', length_check],
-    ['At least one upper case letter', has_upper],
-    ['At least one lower case letter', has_lower],
-    ['At least one digit', has_digit],
-]
-
-# sorting the requirements list to display the passed requirements at the top.
-reqs.sort(key=lambda x: x[1], reverse=True)
-
-# finally displaying the feedback using for loops this time.
-req_num = 1
-for req in reqs:
-    msg = req[0]
-    result = req[1]
-    if result:
-        print(f"{req_num}. ✅ {msg}")
-    else:
-        print(f"{req_num}. ❌ {msg}")
-
-    req_num += 1
-```
-
-```python {*}
-min_length = 8
-has_lower = False
-has_upper = False
-has_digit = False
-length_check = False
-
-print("=====Password Strength Checker=====")
-print("Criteria: ")
-print(f"Requires a minimum length of {min_length} letters")
-print("At least one lower case letter")
-print("At least one upper case letter")
-print("At least one digit")
-print()
-
-password = input("Enter a password: ")
-
-# checking for a lowercase letter
-for char in 'abcdefghijkmnopqrstuvwxyz':
-    if char in password:
-        has_lower = True
-        break
-
-# checking for a lowercase letter
-for char in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
-    if char in password:
-        has_upper = True
-        break
-
-# checking for a digit
-for char in '0123456789':
-    if char in password:
-        has_digit = True
-        break
-
-# checking for min length requirement
-length_check = len(password) >= min_length
-
-# finally giving the feedback
-if length_check and has_upper and has_lower and has_digit:
-    print("All requirements passed.")
-else:
-    print("Password not suitable")
-
-print()
-print('Requirements checklist')
-
-# a list of lists. each item stores the message and the boolean that determines if the requirement was passed or not
-reqs = [
-    [f'Minimum length: {min_length}', length_check],
-    ['At least one upper case letter', has_upper],
-    ['At least one lower case letter', has_lower],
-    ['At least one digit', has_digit],
-]
-
-# sorting the requirements list to display the passed requirements at the top.
-reqs.sort(key=lambda x: x[1], reverse=True)
-
-# finally displaying the feedback using for loops this time.
-req_num = 1
-for req in reqs:
-    msg = req[0]
-    result = req[1]
-    if result:
-        print(f"{req_num}. ✅ {msg}")
-    else:
-        print(f"{req_num}. ❌ {msg}")
-
-    req_num += 1
-```
-````
-
-
 ---
 layout: quote
 ---
 
 # Your turn
 
-<v-click>
-
-[TRY IT] Test with "hello", "Hello123", and "PASSWORD".
-
-</v-click>
 
 <v-click>
 
