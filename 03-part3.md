@@ -31,9 +31,6 @@ src: ./pages/6-building-lists-with-loops.md
 src: ./pages/username-generator.md
 ---
 
----
-src: ./pages/currency-formatting.md
----
 
 ---
 src: ./pages/filter-a-list-of-files.md
@@ -56,10 +53,3 @@ src: ./pages/printing-a-receipt.md
 src: ./pages/atm-machine-with-for-loops.md
 ---
 
----
-src: ./pages/8-split-and-join.md
----
-
----
-src: ./pages/9-tuples.md
----

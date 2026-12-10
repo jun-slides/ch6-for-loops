@@ -4,7 +4,7 @@ layout: quote
 
 # Avoiding code duplication with loops
 
-Below are some good examples of how you would use for loops in real life to clean up your code and avoid code duplication.
+Next are some good examples of how you would use for loops in real life to clean up your code and avoid code duplication.
 
 
 ---
@@ -23,10 +23,14 @@ Takes a sentence and replaces multiple words with emoji using a loop.
   ></iframe>
 </div>
 
+<v-click>
+
+[TRY IT] Type "I love my dog and cat" and see what happens!
+
+</v-click>
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # Starting code
@@ -57,7 +61,6 @@ print()
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # Solution
@@ -165,18 +168,6 @@ print(f"{message}")
 ````
 
 
----
-layout: quote
----
-
-# Your turn
-
-<v-click>
-
-[TRY IT] Type "I love my dog and cat" and see what happens!
-
-</v-click>
-
 <v-click>
 
 [MODIFY] Add more word/emoji pairs to the list.
@@ -207,7 +198,7 @@ How do we solve this problem? Nested loops and exact string comparison using `==
 
 ---
 layout: quote
-zoom: 0.7
+zoom: 0.75
 ---
 
 # Solution (improved)

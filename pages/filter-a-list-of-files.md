@@ -4,8 +4,26 @@ layout: quote
 
 # Exercise: Filter a List of files
 
-Filters a list of files to find only the images, using slicing and the `in` operator.
+Filters a list of files to find only the images.
 
+```python
+files = [
+    "photo.png", "notes.txt", "logo.svg", "report.pdf",
+    "selfie.jpg", "data.csv", "banner.png", "readme.md"
+]
+```
+
+
+<v-click>
+
+**Output**
+
+```python
+["photo.png", "logo.svg", "selfie.jpg", "banner.png"]
+```
+
+
+</v-click>
 
 ---
 layout: quote
@@ -33,6 +51,7 @@ You have a list of files in a folder. Write a program that:
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Starting code
@@ -55,7 +74,7 @@ images = []
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.2
 ---
 
 # Solution
@@ -127,16 +146,3 @@ print(f"Images only: {images}")
 print(f"Found {len(images)} images")
 ```
 ````
-
-
----
-layout: quote
----
-
-# Your turn
-
-<v-click>
-
-[MODIFY] Also filter for `.pdf` files into a separate `documents` list.
-
-</v-click>

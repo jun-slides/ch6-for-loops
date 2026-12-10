@@ -12,6 +12,16 @@ drawings:
 
 
 ---
+src: ./pages/8-split-and-join.md
+---
+
+---
+src: ./pages/9-tuples.md
+---
+
+
+
+---
 src: ./pages/10-list-comprehensions.md
 ---
 

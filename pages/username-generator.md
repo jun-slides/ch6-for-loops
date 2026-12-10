@@ -7,13 +7,29 @@ layout: quote
 Turns a list of full names into lowercase usernames by combining the first initial with the last name.
 
 
+
+**given names list**
+```python
+names = ["Alice Smith", "Bob Jones", "Charlie Brown"]
+```
+
+<v-click>
+
+**output**
+```python
+["asmith", "bjones", "cbrown"]
+```
+
+</v-click>
+
 ---
 layout: quote
+zoom: 1.1
 ---
+
 
 # Instructions
 
-You have a list of employee names. Your task is to generate a username for each person by:
 
 <v-clicks>
 
@@ -34,13 +50,13 @@ For example, `"Alice Smith"` should produce `"asmith"`.
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Starting code
 
 ```python
-full_names = ["Alice Smith", "Bob Jones", "Charlie Brown",
-              "Diana Prince"]
+full_names = ["Alice Smith", "Bob Jones", "Charlie Brown"]
 
 usernames = []
 
@@ -58,18 +74,19 @@ print(usernames)
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Solution
 
 ````md magic-move {lines:true}
 ```python {*}
-full_names = ["Alice Smith", "Bob Jones", "Charlie Brown", "Diana Prince"]
+full_names = ["Alice Smith", "Bob Jones", "Charlie Brown"]
 usernames = []
 ```
 
 ```python {4-9}
-full_names = ["Alice Smith", "Bob Jones", "Charlie Brown", "Diana Prince"]
+full_names = ["Alice Smith", "Bob Jones", "Charlie Brown"]
 usernames = []
 
 for name in full_names:
@@ -81,7 +98,7 @@ for name in full_names:
 ```
 
 ```python {11}
-full_names = ["Alice Smith", "Bob Jones", "Charlie Brown", "Diana Prince"]
+full_names = ["Alice Smith", "Bob Jones", "Charlie Brown"]
 usernames = []
 
 for name in full_names:
@@ -95,7 +112,7 @@ print(usernames)  # ['asmith', 'bjones', 'cbrown', 'dprince']
 ```
 
 ```python {*}
-full_names = ["Alice Smith", "Bob Jones", "Charlie Brown", "Diana Prince"]
+full_names = ["Alice Smith", "Bob Jones", "Charlie Brown"]
 usernames = []
 
 for name in full_names:

@@ -6,6 +6,33 @@ layout: quote
 
 Prints a formatted receipt using nested lists to keep item names and prices together.
 
+```python
+menu = [
+    ["Coffee", 4.50],
+    ["Sandwich", 8.99],
+    ["Cookie", 2.50],
+    ["Water", 1.50]
+]
+```
+
+
+
+**Expected output**
+
+````md magic-move
+```text
+======================
+      RECEIPT
+======================
+Coffee     |  $4.50
+Sandwich   |  $8.99
+Cookie     |  $2.50
+Water      |  $1.50
+----------------------
+Total           $17.49
+```
+````
+
 
 ---
 layout: quote
@@ -25,28 +52,10 @@ Instead of keeping items and prices in separate lists (which can easily get out 
 </v-clicks>
 
 
----
-layout: quote
----
-
-# Expected output
-
-```text
-======================
-      RECEIPT
-======================
-Coffee     |  $4.50
-Sandwich   |  $8.99
-Cookie     |  $2.50
-Water      |  $1.50
-----------------------
-Total           $17.49
-```
-
 
 ---
 layout: quote
-zoom: 0.9
+zoom: 1.2
 ---
 
 # Starting code
@@ -60,11 +69,6 @@ menu = [
     ["Water", 1.50]
 ]
 
-print("=" * 30)
-print("       RECEIPT")
-print("=" * 30)
-
-total = 0
 
 # Loop through each item in the menu
     # Get the name (item[0]) and price (item[1])
@@ -76,7 +80,6 @@ total = 0
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # Solution
@@ -91,18 +94,7 @@ menu = [
 ]
 ```
 
-```python {8-10}
-menu = [
-    ["Coffee", 4.50],
-    ["Sandwich", 8.99],
-    ["Cookie", 2.50],
-    ["Water", 1.50]
-]
 
-print("=" * 22)
-print("      RECEIPT")
-print("=" * 22)
-```
 
 ```python {12}
 menu = [
@@ -190,17 +182,7 @@ print(f"{'Total':<15} ${total:.2f}")
 ````
 
 
----
-layout: quote
----
 
-# Your turn
-
-<v-click>
-
-[MODIFY] Add a quantity to each item `[name, price, quantity]` and calculate item totals.
-
-</v-click>
 
 
 ---
@@ -211,19 +193,22 @@ layout: quote
 
 Now prints quantity and price for the quantity bought.
 
+
+
+```python
+menu = [
+    ["Coffee", 4.50, 3],
+    ["Sandwich", 8.99, 4],
+    ["Cookie", 2.50, 2],
+    ["Water", 1.50, 1]
+]
+```
+
 <v-click>
 
-Extend the previous example to print the quantity and total for each quantity. This time the list also contains the quantity for each item in the starting code.
+**Output**
 
-</v-click>
-
-
----
-layout: quote
----
-
-# Expected output
-
+````md magic-move {lines:true}
 ```text
 ================================
             RECEIPT
@@ -235,7 +220,9 @@ Water     | 1x | $1.50 | $1.50
 --------------------------------
 Total                   $55.96
 ```
+````
 
+</v-click>
 
 ---
 layout: quote
@@ -243,23 +230,19 @@ layout: quote
 
 # Starting code
 
-```python
+```python {lines:true}
 menu = [
     ["Coffee", 4.50, 3],
     ["Sandwich", 8.99, 4],
     ["Cookie", 2.50, 2],
     ["Water", 1.50, 1]
 ]
-
-print("=" * 32)
-print("            RECEIPT")
-print("=" * 32)
 ```
 
 
 ---
 layout: quote
-zoom: 0.8
+zoom: 0.95
 ---
 
 # Solution

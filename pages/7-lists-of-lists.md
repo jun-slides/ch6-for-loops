@@ -1,12 +1,23 @@
 ---
 layout: quote
+zoom: 1.2
 ---
 
-# Lists of lists
+# Nested Lists: Lists of lists
 
 A **list of lists** (also called a nested list) is a list where each item is itself a list. This is useful when you want to keep related data together — like a name and a price, or a row in a table.
 
-```python
+````md magic-move {lines:true}
+```python {*|1-3|5-6}
+# Instead of two separate lists that can get out of sync:
+names = ["Alice", "Bob", "Charlie"]
+scores = [85, 92, 78]
+
+# Use a list of lists — each person is one item:
+students = [["Alice", 85], ["Bob", 92],["Charlie", 78]]
+```
+
+```python {5-10|*}
 # Instead of two separate lists that can get out of sync:
 names = ["Alice", "Bob", "Charlie"]
 scores = [85, 92, 78]
@@ -18,13 +29,52 @@ students = [
     ["Charlie", 78]
 ]
 ```
+````
 
 
 ---
 layout: quote
+zoom: 1.2
 ---
 
 # Accessing items in a nested list
+
+````md magic-move {lines:true}
+```python
+students = [
+    ["Alice", 85],
+    ["Bob", 92],
+    ["Charlie", 78]
+]
+
+# ["Alice", 85]  — the whole first item
+# "Alice"        — first element of first item
+# 85             — second element of first item
+```
+
+```python
+students = [
+    ["Alice", 85],
+    ["Bob", 92],
+    ["Charlie", 78]
+]
+
+print(students[0])      # ["Alice", 85]  — the whole first item
+# "Alice"        — first element of first item
+# 85             — second element of first item
+```
+
+```python
+students = [
+    ["Alice", 85],
+    ["Bob", 92],
+    ["Charlie", 78]
+]
+
+print(students[0])      # ["Alice", 85]  — the whole first item
+print(students[0][0])   # "Alice"        — first element of first item
+# 85             — second element of first item
+```
 
 ```python
 students = [
@@ -37,6 +87,7 @@ print(students[0])      # ["Alice", 85]  — the whole first item
 print(students[0][0])   # "Alice"        — first element of first item
 print(students[0][1])   # 85             — second element of first item
 ```
+````
 
 <v-click>
 
@@ -53,6 +104,15 @@ layout: quote
 
 When you loop over a nested list, each iteration gives you one inner list:
 
+````md magic-move {lines:true}
+```python
+students = [
+    ["Alice", 85],
+    ["Bob", 92],
+    ["Charlie", 78]
+]
+```
+
 ```python
 students = [
     ["Alice", 85],
@@ -65,6 +125,7 @@ for student in students:
     score = student[1]
     print(f"{name}: {score}")
 ```
+````
 
 <v-click>
 
@@ -91,10 +152,10 @@ for student in students:
     print(f"{name}: {score}")
 ```
 
-```python {3|4}
+```python {2-3|4}
 students = [["Alice", 85], ["Bob", 92]]
-
-for student in students:   # student = ["Alice", 85]
+#                     ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Alice', 85])
     name = student[0]
     score = student[1]
     print(f"{name}: {score}")
@@ -102,17 +163,17 @@ for student in students:   # student = ["Alice", 85]
 
 ```python {4}
 students = [["Alice", 85], ["Bob", 92]]
-
-for student in students:   # student = ["Alice", 85]
+#                     ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Alice', 85])
     name = ["Alice", 85][0]
     score = student[1]
     print(f"{name}: {score}")
 ```
 
-```python {4|5}
+```python {4|3,5}
 students = [["Alice", 85], ["Bob", 92]]
-
-for student in students:   # student = ["Alice", 85]
+#                     ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Alice', 85])
     name = "Alice"
     score = student[1]
     print(f"{name}: {score}")
@@ -120,65 +181,182 @@ for student in students:   # student = ["Alice", 85]
 
 ```python {5}
 students = [["Alice", 85], ["Bob", 92]]
-
-for student in students:   # student = ["Alice", 85]
+#                     ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Alice', 85])
     name = "Alice"
     score = ["Alice", 85][1]
     print(f"{name}: {score}")
 ```
 
-```python {5|6}
+```python {5|4,6}
 students = [["Alice", 85], ["Bob", 92]]
-
-for student in students:   # student = ["Alice", 85]
+#                     ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Alice', 85])
     name = "Alice"
     score = 85
     print(f"{name}: {score}")
 ```
 
-```python {6|3}
+```python {6|5-6}
 students = [["Alice", 85], ["Bob", 92]]
-
-for student in students:   # student = ["Alice", 85]
+#                     ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Alice', 85])
     name = "Alice"
     score = 85
-    print(f"Alice: 85")
-```
-
-```python {3|4}
-students = [["Alice", 85], ["Bob", 92]]
-
-for student in students:   # student = ["Bob", 92]
-    name = "Alice"
-    score = 85
-    print(f"Alice: 85")
-```
-
-```python {4|5}
-students = [["Alice", 85], ["Bob", 92]]
-
-for student in students:   # student = ["Bob", 92]
-    name = "Bob"
-    score = 85
-    print(f"Alice: 85")
-```
-
-```python {5|6}
-students = [["Alice", 85], ["Bob", 92]]
-
-for student in students:   # student = ["Bob", 92]
-    name = "Bob"
-    score = 92
-    print(f"Alice: 85")
+    print(f"Alice: {score}")
 ```
 
 ```python {6}
 students = [["Alice", 85], ["Bob", 92]]
+#                     ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Alice', 85])
+    name = "Alice"
+    score = 85
+    print("Alice: 85")
+```
 
-for student in students:   # student = ["Bob", 92]
+```python {6}
+students = [["Alice", 85], ["Bob", 92]]
+#                     ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Alice', 85])
+    name = "Alice"
+    score = 85
+    print("Alice: 85")   # Alice: 85
+```
+
+```python {6|5}
+students = [["Alice", 85], ["Bob", 92]]
+#                     ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Alice', 85])
+    name = "Alice"
+    score = 85
+    print(f"{name}: {score}")
+```
+
+```python {5|4}
+students = [["Alice", 85], ["Bob", 92]]
+#                     ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Alice', 85])
+    name = "Alice"
+    score = student[1]
+    print(f"{name}: {score}")
+```
+
+```python {4|2-3}
+students = [["Alice", 85], ["Bob", 92]]
+#                     ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Alice', 85])
+    name = student[0]
+    score = student[1]
+    print(f"{name}: {score}")
+```
+
+```python {2-3|4}
+students = [["Alice", 85], ["Bob", 92]]
+#                                   ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Bob', 92])
+    name = student[0]
+    score = student[1]
+    print(f"{name}: {score}")
+```
+
+```python {4}
+students = [["Alice", 85], ["Bob", 92]]
+#                                   ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Bob', 92])
+    name = ["Bob", 92][0]
+    score = student[1]
+    print(f"{name}: {score}")
+```
+
+```python {4|3,5}
+students = [["Alice", 85], ["Bob", 92]]
+#                                   ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Bob', 92])
+    name = "Bob"
+    score = student[1]
+    print(f"{name}: {score}")
+```
+
+```python {5}
+students = [["Alice", 85], ["Bob", 92]]
+#                                   ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Bob', 92])
+    name = "Bob"
+    score = ["Bob", 92][1]
+    print(f"{name}: {score}")
+```
+
+```python {5|4,6}
+students = [["Alice", 85], ["Bob", 92]]
+#                                   ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Bob', 92])
     name = "Bob"
     score = 92
-    print(f"Bob: 92")
+    print(f"{name}: {score}")
+```
+
+```python {6|5-6}
+students = [["Alice", 85], ["Bob", 92]]
+#                                   ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Bob', 92])
+    name = "Bob"
+    score = 92
+    print(f"Bob: {score}")
+```
+
+```python {6}
+students = [["Alice", 85], ["Bob", 92]]
+#                                   ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Bob', 92])
+    name = "Bob"
+    score = 92
+    print("Bob: 92")
+```
+
+```python {6}
+students = [["Alice", 85], ["Bob", 92]]
+#                                   ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Bob', 92])
+    name = "Bob"
+    score = 92
+    print("Bob: 92")   # Bob: 92
+```
+
+```python {6|5}
+students = [["Alice", 85], ["Bob", 92]]
+#                                   ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Bob', 92])
+    name = "Bob"
+    score = 92
+    print(f"{name}: {score}")
+```
+
+```python {5|4}
+students = [["Alice", 85], ["Bob", 92]]
+#                                   ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Bob', 92])
+    name = "Bob"
+    score = student[1]
+    print(f"{name}: {score}")
+```
+
+```python {4|2-3}
+students = [["Alice", 85], ["Bob", 92]]
+#                                   ⬇️
+for student in [["Alice", 85], ["Bob", 92]]:     # (student = ['Bob', 92])
+    name = student[0]
+    score = student[1]
+    print(f"{name}: {score}")
+```
+
+```python {2-3}
+students = [["Alice", 85], ["Bob", 92]]
+
+for student in [["Alice", 85], ["Bob", 92]]:     # no students left, loop ends
+    name = student[0]
+    score = student[1]
+    print(f"{name}: {score}")
 ```
 
 ```python {*}
@@ -189,5 +367,4 @@ for student in students:
     score = student[1]
     print(f"{name}: {score}")
 ```
-
 ````
