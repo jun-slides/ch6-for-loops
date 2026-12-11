@@ -6,7 +6,7 @@ layout: quote
 
 You've been building lists with loops like this:
 
-```python
+```python {*|1-2||4-5|7|*} {lines:true}
 numbers = [1, 2, 3, 4, 5]
 squares = []
 
@@ -16,21 +16,18 @@ for n in numbers:
 print(squares)  # [1, 4, 9, 16, 25]
 ```
 
-
----
-layout: quote
----
-
-# The comprehension way
+<v-click>
 
 Python has a shorter way to write this — called a **list comprehension**:
 
-```python
+```python {*|1|2|4|*} {lines:true}
 numbers = [1, 2, 3, 4, 5]
 squares = [n ** 2 for n in numbers]
 
 print(squares)  # [1, 4, 9, 16, 25]
 ```
+
+</v-click>
 
 <v-click>
 
@@ -47,6 +44,7 @@ Read it left to right: *"give me n ** 2, for each n in numbers"*.
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # How a comprehension is evaluated
@@ -86,25 +84,43 @@ layout: quote
 
 # More examples
 
-```python {*|4-5|7-8|10-11}
-names = ["alice", "bob", "charlie"]
+<v-click>
 
-# Uppercase every name
+Uppercase every name
+```python
+names = ["alice", "bob", "charlie"]
 upper = [name.upper() for name in names]
 # ["ALICE", "BOB", "CHARLIE"]
+```
 
-# Get the length of each name
+</v-click>
+
+
+<v-click>
+
+Get the length of each name
+```python
+names = ["alice", "bob", "charlie"]
 lengths = [len(name) for name in names]
 # [5, 3, 7]
+```
 
-# Double every number in a range
+</v-click>
+
+<v-click>
+
+Double every number in a range
+```python
 doubles = [n * 2 for n in range(1, 6)]
 # [2, 4, 6, 8, 10]
 ```
 
+</v-click>
+
 
 ---
 layout: quote
+zoom: 1.1
 ---
 
 # Filtering with if
@@ -120,12 +136,7 @@ for n in numbers:
 print(evens)  # [2, 4, 6, 8, 10]
 ```
 
-
----
-layout: quote
----
-
-# Filtering with a comprehension
+<v-click>
 
 You can do exactly the same thing with a list comprehension — just add `if` at the end:
 
@@ -135,14 +146,11 @@ evens = [n for n in numbers if n % 2 == 0]
 print(evens)  # [2, 4, 6, 8, 10]
 ```
 
+</v-click>
+
+
 <v-click>
 
 Pattern: `[expression for item in iterable if condition]`
-
-</v-click>
-
-<v-click>
-
-[TRY IT] Modify the evens comprehension to collect only numbers greater than 5 instead.
 
 </v-click>

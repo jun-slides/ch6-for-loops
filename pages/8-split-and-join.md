@@ -23,14 +23,17 @@ words = sentence.split()
 print(words)  # ['I', 'like', 'python', 'and', 'pianos']
 ```
 
+<br>
 
----
-layout: quote
----
+<v-click> 
 
-# Splitting on a specific character
-
+### Splitting on a specific character
 You can also split on a specific character by passing it as an argument:
+
+</v-click> 
+
+<v-click> 
+
 
 ```python
 date = "2026-04-07"
@@ -41,22 +44,39 @@ csv_row = "Alice,25,London"
 fields = csv_row.split(",")
 print(fields)  # ['Alice', '25', 'London']
 ```
+</v-click> 
 
 
 ---
 layout: quote
 ---
 
-# Exercises: split
+# Exercise: Word counter
 
-**1. Word counter**
+Ask the user to type a sentence and print the number of words in that sentence
 
-```python
-sentence = input("Enter a sentence: ")
+<div v-click>
+  <iframe
+    v-if="$clicks >= 1"
+    src="https://trinket.strivemath.org/embed/python3/b82f8fafbaeb?outputOnly=true&runOption=run&start=result"
+    class="w-full h-80 rounded-lg border border-gray-500/40 mt-6"
+  ></iframe>
+</div>
 
-# Split the sentence into words
-# Print the number of words
-```
+
+---
+layout: quote
+zoom: 1.2
+---
+
+# Exercise: Word counter
+
+**Instructions**
+
+- Ask the user to type a sentence
+- Split the sentence into words
+- Print the number of words
+
 
 <v-click>
 
@@ -87,14 +107,16 @@ sentence = " ".join(words)
 print(sentence)  # "I like teaching python and playing piano"
 ```
 
+<v-click>
 
----
-layout: quote
----
-
-# The separator
+**The separator**
 
 The string before `.join()` is the **separator** — it goes between each item:
+
+</v-click>
+
+<v-click>
+
 
 ```python
 parts = ['2026', '04', '07']
@@ -103,6 +125,7 @@ print("/".join(parts))   # "2026/04/07"
 print("".join(parts))    # "20260407" (no separator)
 ```
 
+</v-click>
 
 ---
 layout: quote
@@ -119,9 +142,17 @@ for word in words:
     # small problem: adds a space after the last item.
     sentence = sentence + word + ' '
 
+```
+
+<v-click>
+
+Using `.join()`
+```python
 # The join way
 sentence = " ".join(words)
 ```
+
+</v-click>
 
 <v-click>
 
@@ -136,11 +167,26 @@ layout: quote
 
 # Exercises: join
 
-**1. Reverse the words in a sentence**
+**Reverse the words in a sentence**
+
+<div v-click>
+  <iframe
+    v-if="$clicks >= 1"
+    src="https://trinket.strivemath.org/embed/python3/15c1bdb046f7?outputOnly=true&runOption=run&start=result"
+    class="w-full h-80 rounded-lg border border-gray-500/40 mt-6"
+  ></iframe>
+</div>
+
+---
+layout: quote
+---
+
+**Reverse the words in a sentence**
+
+**Instructions**
 
 ```python
-sentence = "Python is really fun to learn"
-
+# Ask the user to type a sentence
 # Split into words
 # Reverse the list
 # Join back into a string and print
@@ -151,10 +197,11 @@ sentence = "Python is really fun to learn"
 **Solution**
 
 ```python
-sentence = "Python is really fun to learn"
+sentence = input("Enter a sentence: ")
 words = sentence.split()
 words.reverse()
-print(" ".join(words))  # "learn to fun really is Python"
+print()
+print(f"Sentence reversed: {' '.join(words)}")
 ```
 
 </v-click>

@@ -43,14 +43,12 @@ outer=2, inner=2
 
 </v-click>
 
+<v-click>
 
----
-layout: quote
----
+**Counting iterations:** Total iterations = 3 × 3 = **9**. In general: outer count × inner count.
 
-# Counting iterations
+</v-click>
 
-Total iterations = 3 × 3 = **9**. In general: outer count × inner count.
 
 <v-click>
 
@@ -61,6 +59,7 @@ Total iterations = 3 × 3 = **9**. In general: outer count × inner count.
 
 ---
 layout: quote
+zoom: 1.3
 ---
 
 # How the inner loop restarts
@@ -151,7 +150,6 @@ for i in range(2):
 
 ---
 layout: quote
-zoom: 0.9
 ---
 
 # A practical example: multiplication table
@@ -192,12 +190,32 @@ for row in range(1, 4):
 
 ---
 layout: quote
-zoom: 0.9
 ---
 
 # Nested lists
 
 When you have a list of lists, a nested loop is the natural way to reach every item inside every inner list. The outer loop gives you each inner list, the inner loop gives you each item within it:
+
+````md magic-move {lines:true}
+```python
+classroom = [
+    ["Alice", "Bob", "Charlie"],
+    ["Diana", "Eric", "Frank"],
+    ["Grace", "Henry", "Iris"]
+]
+
+```
+
+```python
+classroom = [
+    ["Alice", "Bob", "Charlie"],
+    ["Diana", "Eric", "Frank"],
+    ["Grace", "Henry", "Iris"]
+]
+
+for row in classroom:
+
+```
 
 ```python
 classroom = [
@@ -210,6 +228,7 @@ for row in classroom:
     for student in row:
         print(student)
 ```
+````
 
 <v-click>
 
@@ -232,6 +251,24 @@ layout: quote
 
 Strings are sequences too, so you can loop through a list of words and then through each word's characters:
 
+````md magic-move {lines:true}
+```python
+words = ["Python", "is", "fun"]
+
+for word in words:
+    print(f"Word: {word}")
+```
+
+
+```python
+words = ["Python", "is", "fun"]
+
+for word in words:
+    print(f"Word: {word}")
+    for char in word:
+        print(f"  {char}")
+```
+
 ```python
 words = ["Python", "is", "fun"]
 
@@ -242,8 +279,5 @@ for word in words:
     print()
 ```
 
-<v-click>
 
-[TRY IT] Change `words` to a list of your own choosing and run it.
-
-</v-click>
+````

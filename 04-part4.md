@@ -20,6 +20,10 @@ src: ./pages/9-tuples.md
 ---
 
 
+---
+src: ./pages/9-tuples2.md
+---
+
 
 ---
 src: ./pages/10-list-comprehensions.md

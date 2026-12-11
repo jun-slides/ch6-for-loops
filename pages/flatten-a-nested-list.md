@@ -7,11 +7,25 @@ layout: quote
 Given a nested list, collect every item into a single flat list using nested loops.
 
 
+
+```python
+nested = [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9]
+]
+```
+
+Expected: `[1, 2, 3, 4, 5, 6, 7, 8, 9]`
+
 ---
 layout: quote
 ---
 
-# Starting code
+# Exercise: 2. Flatten a nested list
+
+
+**Starting code**
 
 ```python
 nested = [
@@ -26,12 +40,9 @@ nested = [
 # Expected: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 ```
 
+<v-click>
 
----
-layout: quote
----
-
-# Solution
+**Solution**
 
 ```python
 flat = []
@@ -40,3 +51,5 @@ for inner in nested:
         flat.append(item)
 print(flat)
 ```
+
+</v-click>

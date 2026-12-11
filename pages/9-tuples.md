@@ -6,11 +6,16 @@ layout: quote
 
 You've been using lists to group related items together. Python has another sequence type that looks almost identical but with one key difference: **tuples are immutable** — once created, they can't be changed.
 
+
+**Lists**
 ```python
 # List — mutable (can be changed)
 coords_list = [10, 20]
 coords_list[0] = 99  # Works fine
+```
 
+**Tuples**
+```python
 # Tuple — immutable (cannot be changed)
 coords_tuple = (10, 20)
 coords_tuple[0] = 99  # TypeError!
@@ -21,7 +26,8 @@ coords_tuple[0] = 99  # TypeError!
 layout: quote
 ---
 
-# Creating tuples
+# Working with tuples
+
 
 Tuples use **parentheses** instead of square brackets:
 
@@ -31,12 +37,7 @@ colors = ("red", "green", "blue")
 person = ("Alice", 30, "London")
 ```
 
-
----
-layout: quote
----
-
-# Reading and looping
+<v-click>
 
 You can access items by index, just like a list:
 
@@ -46,6 +47,11 @@ print(person[1])  # 30
 print(colors[-1]) # "blue"
 ```
 
+</v-click>
+
+
+<v-click>
+
 And iterate through them the same way:
 
 ```python
@@ -53,6 +59,7 @@ for color in colors:
     print(color)
 ```
 
+</v-click>
 
 ---
 layout: quote
@@ -68,6 +75,12 @@ layout: quote
 
 </v-click>
 
+<v-click>
+
+And even if you never dicide to use tuples, it's still important to  familiarize ourselves about them because python uses tuples as a foundation of intermediate topics (like `*args`, `unpacking`, `returning multiple values`) functions and methods like `zip()`, `enumerate()`, `dict.items()` also use tuples extensively.
+
+
+</v-click>
 
 ---
 layout: quote
@@ -77,17 +90,34 @@ layout: quote
 
 Use a tuple when the data is **fixed and shouldn't change**:
 
-```python
-# A coordinate on a map — you wouldn't want this to accidentally change
-location = (51.5074, -0.1278)  # London
+<v-click>
 
-# RGB colour values — fixed components
+A coordinate on a map — you wouldn't want this to accidentally change
+```python
+location = (51.5074, -0.1278)  # London
+```
+
+</v-click>
+
+
+<v-click>
+
+RGB colour values — fixed components
+```python
 red = (255, 0, 0)
 green = (0, 255, 0)
+```
+</v-click>
 
-# Days of the week — always the same, always in order
+
+<v-click>
+
+Days of the week — always the same, always in order
+```python
 days = ("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun")
 ```
+
+</v-click>
 
 <v-click>
 
@@ -111,6 +141,20 @@ print(x)  # 10
 print(y)  # 20
 ```
 
+<v-click>
+
+**same as**
+
+```python
+point = (10, 20)
+x = point[0]
+y = point[1]
+
+print(x)  # 10
+print(y)  # 20
+```
+</v-click>
+
 
 ---
 layout: quote
@@ -118,8 +162,10 @@ layout: quote
 
 # Unpacking a list
 
+works with a list too
+
 ```python
-person = ["Alice", 30, "London"]  # works with a list too
+person = ["Alice", 30, "London"]
 name, age, city = person
 print(f"{name} is {age} years old and lives in {city}.")
 ```
@@ -160,7 +206,6 @@ x, y, *_ = nums
 
 ---
 layout: quote
-zoom: 0.9
 ---
 
 # Exercises: tuples
@@ -214,7 +259,6 @@ my_tuple = (1, 2, 3)
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # Spot the difference: solution
@@ -238,3 +282,6 @@ for item in my_list:
 for item in my_tuple:
     print(item)
 ```
+
+
+

@@ -4,23 +4,12 @@ layout: quote
 
 # Exercise: 1. Full multiplication table
 
-Print a 5×10 multiplication table.
-
-
----
-layout: quote
----
-
-# Instructions
 
 Print a 5×10 multiplication table. Each row should show all 10 products on one line, separated by spaces.
 
+<v-click>
 
----
-layout: quote
----
-
-# Expected output
+**Expected output**
 
 ```text
 1 2 3 4 5 6 7 8 9 10 
@@ -30,12 +19,16 @@ layout: quote
 5 10 15 20 25 30 35 40 45 50 
 ```
 
+</v-click>
 
 ---
 layout: quote
 ---
 
-# Starting code
+# Exercise: 1. Full multiplication table
+
+
+**Starting code**
 
 ```python
 # Outer loop: rows 1 to 5
@@ -44,12 +37,9 @@ layout: quote
 # After the inner loop, call print() to move to the next line
 ```
 
+<v-click>
 
----
-layout: quote
----
-
-# Solution
+**Solution**
 
 ```python
 for i in range(1, 6):
@@ -57,3 +47,15 @@ for i in range(1, 6):
         print(i * j, end=' ')
     print()
 ```
+
+</v-click>
+
+<v-click>
+
+[QUESTION] How to left pad the numbers with zeros so they line up
+
+</v-click>
+
+<v-click>
+[MODIFY] ask user to enter the row and column count of the table.
+</v-click>

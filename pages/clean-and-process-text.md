@@ -6,28 +6,24 @@ layout: quote
 
 Takes a messy list of strings, strips whitespace, lowercases, and removes empty entries — all in one comprehension.
 
+```python
+raw_data = ["  Alice ", "BOB", "", "  ", "Charlie ", "DAVE"]
+```
 
----
-layout: quote
----
+Clean: strip whitespace, lowercase, remove empty entries
 
-# Instructions
+Expected: `['alice', 'bob', 'charlie', 'dave']`
 
-<v-clicks>
-
-1. Start with a list of raw strings — some with extra spaces, some empty or whitespace-only
-2. Use `.strip()` to clean each entry and `.lower()` to normalize case
-3. Filter out entries that are empty after stripping (empty strings are falsy)
-4. Do it all in a single comprehension
-
-</v-clicks>
 
 
 ---
 layout: quote
 ---
 
-# Starting code
+# Exercise: Clean and Process Text
+
+
+**Starting code**
 
 ```python
 raw_data = ["  Alice ", "BOB", "", "  ", "Charlie ", "DAVE"]
@@ -39,12 +35,9 @@ cleaned = []  # Replace with a comprehension
 print(cleaned)
 ```
 
+<v-click>
 
----
-layout: quote
----
-
-# Solution
+**Solution**
 
 ```python
 raw_data = ["  Alice ", "BOB", "", "  ", "Charlie ", "DAVE"]
@@ -52,12 +45,7 @@ cleaned = [name.strip().lower() for name in raw_data if name.strip()]
 print(cleaned)  # ['alice', 'bob', 'charlie', 'dave']
 ```
 
-
----
-layout: quote
----
-
-# Your turn
+</v-click>
 
 <v-click>
 
